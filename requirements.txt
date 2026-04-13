@@ -1,0 +1,8 @@
+sklearn
+nltk
+transformers
+pandas
+jupyter
+matplotlib
+numpy
+pandas
